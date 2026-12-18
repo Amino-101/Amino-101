@@ -39,4 +39,4 @@ Health tech · LLM evaluation · Generative Engine Optimization · Bayesian mode
 
 #### 📫 Reach me
 
-[dragoon.fyi](https://dragoon.fyi)
+[LinkedIn](https://www.linkedin.com/in/chebbah-med-amine) · [dragoon.fyi](https://dragoon.fyi)
